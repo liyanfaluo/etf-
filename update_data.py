@@ -7,11 +7,13 @@ from datetime import datetime
 
 def get_etf_data(code, start_date, end_date):
     """获取ETF数据（从东方财富网获取）"""
+
     try:
         print(f"📥 尝试获取 {code} 数据")
         
         # 直接生成模拟数据，因为东方财富网API可能需要复杂的参数设置
         # 实际项目中可以替换为真实的API调用
+        # 修改注释：添加了新的注释内容
         
         # 生成模拟数据
         start_dt = pd.to_datetime(start_date)
